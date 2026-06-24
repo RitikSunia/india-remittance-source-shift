@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/raw/*
+!data/raw/.gitkeep
+data/clean/*
+!data/clean/.gitkeep
+
+outputs/charts/*.svg
+outputs/findings.csv
+
+.env
+.DS_Store
+Thumbs.db
