@@ -1,6 +1,6 @@
 # Project 3 — Data Sources, Citations & Publication Targets
 
-> KIMI research output | Phase 2: Data Source Inventory  
+> Phase 2: Data Source Inventory  
 > Primary angle: **Remittance Trends — The Structural Shift in India's Diaspora Dollars**
 
 ---
@@ -27,7 +27,7 @@
 - Direct PDF: https://rbidocs.rbi.org.in/rdocs/Bulletin/PDFs/03AR190320254C8A48EE0679434B89E59CB5D5CDA361.PDF
 - Citation: Gajbhiye, D. et al., "Changing Dynamics of India's Remittances – Insights from the Sixth Round of India's Remittances Survey," *RBI Bulletin*, 19 March 2025.
 
-**How to extract data:** Download the PDF and copy Tables/Charts 3, 5, 8, and the state-wise appendix. Use a PDF table extractor (e.g. Tabula, `pdfplumber`, or Claude/Codex helper script) to convert Charts 3 and 8 into CSV.
+**How to extract data:** Download the PDF and copy Tables/Charts 3, 5, 8, and the state-wise appendix. Use a PDF table extractor (e.g. Tabula or `pdfplumber`) to convert Charts 3 and 8 into CSV.
 
 ---
 

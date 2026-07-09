@@ -1,6 +1,6 @@
 # Project 3 — Dataset Collection Log
 
-> KIMI research output | Phase 2: Data Collection & Source Verification  
+> Phase 2: Data Collection & Source Verification  
 > Article angle: **India's remittance source-country structural shift**
 
 ---

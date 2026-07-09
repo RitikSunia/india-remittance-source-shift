@@ -4,7 +4,7 @@ Portfolio project for a data-led article using public datasets, reproducible ana
 
 ## Current Status
 
-Codex scaffold is ready. Add source CSV files to `data/raw/`, then run the scripts in order.
+Project scaffold is ready. Add source CSV files to `data/raw/`, then run the scripts in order.
 
 ## Workflow
 

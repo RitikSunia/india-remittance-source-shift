@@ -1,6 +1,6 @@
 # Project 3 — Topic & Angle Evaluation
 
-> KIMI research output | Phase 1: Topic, Angle & Publication Target
+> Phase 1: Topic, Angle & Publication Target
 
 ## Five Candidate Angles
 
@@ -127,5 +127,5 @@ Or for a sharper Substack lede:
 
 ## Next Step
 
-- **Claude:** Turn the recommended angle into a 1-paragraph pitch.
-- **KIMI:** Collect primary datasets and citations for the remittance story (see `data_sources_and_publications.md`).
+- Turn the recommended angle into a 1-paragraph pitch.
+- Collect primary datasets and citations for the remittance story (see `data_sources_and_publications.md`).

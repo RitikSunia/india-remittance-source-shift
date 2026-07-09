@@ -1,6 +1,6 @@
 # Project 3 — Fact-Check: 5 Headline Statistics
 
-> KIMI research output | Phase 2: Data Collection & Source Verification  
+> Phase 2: Data Collection & Source Verification  
 > Article angle: **India's remittance source-country structural shift**
 
 ---
@@ -93,6 +93,6 @@ To avoid the time-period mismatch, use one of these approaches:
 
 ## Next Step
 
-- **Claude:** Draft the article using Option 1 or Option 2 wording.
-- **Codex:** Prepare data-merge script using the PDF tables and World Bank CSV.
-- **KIMI:** Continue to monitor RBI website for the Seventh Remittances Survey (FY2024–25) which may release updated source-country shares.
+- Draft the article using Option 1 or Option 2 wording.
+- Prepare the data-merge script using the PDF tables and World Bank CSV.
+- Continue to monitor the RBI website for the Seventh Remittances Survey (FY2024–25), which may release updated source-country shares.

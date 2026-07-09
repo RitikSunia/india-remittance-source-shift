@@ -1,7 +1,7 @@
 # References — Project 3 Article
 
 > Formatted for inline citation and end-of-article bibliography  
-> All URLs verified by KIMI, March–June 2025
+> All URLs verified March–June 2025
 
 ---
 
